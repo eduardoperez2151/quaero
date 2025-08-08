@@ -1,0 +1,56 @@
+{
+  "name": "while",
+  "version": "0.1.0",
+  "description": "Implementación del lenguaje While en TypeScript.",
+  "author": "Juan Ignacio Laube",
+  "license": "MIT",
+  "main": "bin/main.js",
+  "scripts": {
+    "start": "node bin/main.js",
+    "build": "gulp",
+    "gen-grammar": "gulp gen-grammar",
+    "test": "gulp test"
+  },
+  "dependencies": {
+    "@types/jest": "^21.1.6",
+    "@types/moo": "^0.3.0",
+    "@types/nearley": "2.9.0",
+    "@types/node": "^8.0.19",
+    "@types/readline-sync": "^1.4.2",
+    "gulp-jest": "^3.0.1",
+    "jest": "^21.2.1",
+    "jest-cli": "^21.2.1",
+    "moo": "^0.4.0",
+    "nearley": "^2.10.2",
+    "readline-sync": "^1.4.7",
+    "ts-jest": "^21.2.2",
+    "underscore": "^1.8.3"
+  },
+  "devDependencies": {
+    "gulp": "^4.0.2",
+    "gulp-cli": "^2.3.0",
+    "gulp-rename": "^1.2.2",
+    "gulp-run": "^1.7.1",
+    "gulp-sourcemaps": "^2.6.0",
+    "gulp-typescript": "^3.2.1",
+    "typescript": "^2.4.2"
+  },
+  "jest": {
+    "transform": {
+      ".(ts|tsx)": "../node_modules/ts-jest/preprocessor.js"
+    },
+    "mapCoverage": true,
+    "testPathIgnorePatterns": [
+      "/node_modules/",
+      "/lib/"
+    ],
+    "testRegex": "(/test/.*|\\.(test|spec))\\.(ts|tsx|js)$",
+    "moduleFileExtensions": [
+      "ts",
+      "tsx",
+      "js",
+      "json"
+    ]
+  },
+  "packageManager": "pnpm@10.11.0+sha512.6540583f41cc5f628eb3d9773ecee802f4f9ef9923cc45b69890fb47991d4b092964694ec3a4f738a420c918a333062c8b925d312f42e4f0c263eb603551f977"
+}
